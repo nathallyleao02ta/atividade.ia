@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vin Rouge Produtos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="logo">
+      <div class="logo-mark">VR</div>
+      <h1 class="brand">Vin Rouge</h1>
+    </header>
+    <section class="card">
+      <h2>Cadastro de produto</h2>
+      <form id="form">
+        <label>Nome
+          <input id="nome" type="text" required>
+        </label>
+        <label>Preço
+          <input id="preco" type="text" required>
+        </label>
+        <label>Categoria
+          <input id="categoria" type="text" required>
+        </label>
+        <label>Descrição
+          <textarea id="descricao" rows="3" required></textarea>
+        </label>
+        <button id="submit">Cadastrar</button>
+      </form>
+    </section>
+    <section class="card" id="list-section">
+      <h2>Produtos cadastrados</h2>
+      <div id="list"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
